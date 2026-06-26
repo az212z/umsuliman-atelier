@@ -163,7 +163,15 @@ footer{border-top:1px solid var(--line);padding:54px 0 34px;text-align:center;co
 .fab{position:fixed;inset-block-end:22px;inset-inline-start:22px;z-index:800;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.6);transition:.3s}
 .fab svg{width:30px;height:30px;fill:#fff}
 .fab:hover{transform:scale(1.1)}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1!important;transform:none!important}#prog{display:none}}
+.grain{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 6s steps(5) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-4%)}60%{transform:translate(-3%,2%)}80%{transform:translate(4%,-2%)}100%{transform:translate(0,0)}}
+#lb{position:fixed;inset:0;z-index:9998;background:rgba(10,7,14,.93);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:5vh;opacity:0;visibility:hidden;transition:.4s var(--ease);cursor:zoom-out}
+#lb.open{opacity:1;visibility:visible}
+#lb img{max-width:92vw;max-height:90vh;border-radius:14px;box-shadow:var(--shadow);transform:scale(.95);transition:.45s var(--ease)}
+#lb.open img{transform:none}
+#lb .x{position:fixed;top:24px;inset-inline-start:26px;color:var(--ink);font-size:2rem;font-family:'Cormorant Garamond';cursor:pointer;opacity:.8}
+.fitem{cursor:zoom-in}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1!important;transform:none!important}#prog,.grain{display:none}}
 @media(max-width:980px){.about .grid,.reel-wrap,.appt .box{grid-template-columns:1fr;gap:38px}.cgrid{grid-template-columns:repeat(2,1fr)}.tgrid{grid-template-columns:repeat(2,1fr);gap:36px 20px}.reel-frame{height:460px}
   .lb .fgrid{grid-template-columns:repeat(2,1fr)}.fitem.tall,.fitem.wide,.fitem.std{grid-column:span 1;grid-row:span 2}
   .menu{position:fixed;inset-block:0 auto;top:0;inset-inline-end:0;height:100vh;width:80%;max-width:320px;background:var(--panel);flex-direction:column;justify-content:center;gap:28px;transform:translateX(-110%);transition:.45s;z-index:950;border-inline-start:1px solid var(--line)}
@@ -185,6 +193,7 @@ footer{border-top:1px solid var(--line);padding:54px 0 34px;text-align:center;co
 
 <header class="hero" id="home">
   <div class="bg"><img src="enh/p1.jpg" alt="فستان سهرة من تصميم ام سليمان"></div>
+  <div class="grain"></div>
   <div class="wrap">
     <span class="ey">دار أزياء · الرياض</span>
     <h1>أناقةٌ تُفصَّل<span class="l2">على <span class="ac">مقاسكِ</span></span></h1>
@@ -194,7 +203,7 @@ footer{border-top:1px solid var(--line);padding:54px 0 34px;text-align:center;co
       <a href="#lookbook" class="btn btn-g">شاهدي الأعمال</a>
     </div>
     <div class="hstat">
-      <div class="it"><b class="en">117K</b><span>متابعة على إنستغرام</span></div>
+      <div class="it"><b class="en cu" data-to="117" data-suf="K">0K</b><span>متابعة على إنستغرام</span></div>
       <div class="it"><b class="en">آلاف</b><span>العرائس والإطلالات</span></div>
       <div class="it"><b class="en">تفصيل</b><span>حسب الطلب على مقاسكِ</span></div>
     </div>
@@ -260,7 +269,7 @@ footer{border-top:1px solid var(--line);padding:54px 0 34px;text-align:center;co
 
 <section class="trust"><div class="wrap">
   <div class="tgrid">
-    <div class="it rv"><b class="en">117K</b><span>متابعة على إنستغرام</span></div>
+    <div class="it rv"><b class="en cu" data-to="117" data-suf="K">0K</b><span>متابعة على إنستغرام</span></div>
     <div class="it rv d1"><b class="en">أيادٍ</b><span>سعودية تُفصِّل كل قطعة</span></div>
     <div class="it rv d2"><b class="en">خصوصية</b><span>تامة في كل تجربة</span></div>
     <div class="it rv d3"><b class="en">الرياض</b><span>أتيليه خاص بالموعد</span></div>
@@ -302,6 +311,7 @@ footer{border-top:1px solid var(--line);padding:54px 0 34px;text-align:center;co
   <div class="fl" style="font-size:.9rem;margin-bottom:14px">ام سليمان للأزياء · مصممة أزياء وتجهيز عرايس · الرياض، المملكة العربية السعودية</div>
   <div class="cp">© 2026 ام سليمان · جميع الحقوق محفوظة · صُمّم بواسطة <a href="https://wa.me/966505989304" target="_blank" rel="noopener">Ali</a></div>
 </div></footer>
+<div id="lb"><span class="x">✕</span><img src="" alt="عرض التصميم"></div>
 <a class="fab" href="https://wa.me/966505213916" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.9.9-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7.3 7.3 0 01-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.9 2.9 0 006 9.3a5 5 0 001.1 2.7 11.6 11.6 0 004.4 3.9 5 5 0 002.2.5 2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
 <script>
 function sendWA(e){e.preventDefault();var n=document.getElementById('f_name').value,o=document.getElementById('f_occ').value,d=document.getElementById('f_date').value,c=document.getElementById('f_city').value,m=document.getElementById('f_msg').value;var t='السلام عليكم، حابة أحجز موعد 🌸%0aالاسم: '+n+'%0aالمناسبة: '+o+(d?'%0aالموعد المفضّل: '+d:'')+(c?'%0aالمدينة: '+c:'')+(m?'%0aتفاصيل: '+m:'');window.open('https://wa.me/966505213916?text='+t,'_blank');return false;}
@@ -317,6 +327,14 @@ function sendWA(e){e.preventDefault();var n=document.getElementById('f_name').va
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1,rootMargin:'0px 0px -7% 0px'});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
   setTimeout(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){el.classList.add('in');});},2800);
+  // count-up
+  var cuO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,to=+el.dataset.to,suf=el.dataset.suf||'',t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);el.textContent=Math.round(p*p*(3-2*p)*to)+suf;if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);cuO.unobserve(el);}});},{threshold:.6});
+  document.querySelectorAll('.cu').forEach(function(el){cuO.observe(el);});
+  // lightbox
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+  document.querySelectorAll('.fitem').forEach(function(f){f.addEventListener('click',function(){lbi.src=f.querySelector('img').src;lb.classList.add('open');});});
+  lb.addEventListener('click',function(){lb.classList.remove('open');});
+  addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
 })();
 </script>
 </body>
