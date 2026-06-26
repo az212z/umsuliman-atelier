@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ام سليمان للأزياء · مصممة أزياء وتجهيز عرايس في الرياض</title>
+<meta name="description" content="ام سليمان · مصممة أزياء سعودية في الرياض. فساتين سهرة وزفاف وتجهيز عرايس، تُفصّل بأيادٍ سعودية على مقاسكِ. احجزي موعدكِ الخاص.">
+<meta name="theme-color" content="#161019">
+<meta property="og:title" content="ام سليمان للأزياء · فساتين سهرة وزفاف بالرياض">
+<meta property="og:description" content="تصاميم تُفصّل على مقاسكِ بأيادٍ سعودية. فساتين سهرة، زفاف، وتجهيز عرايس.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#161019; --panel:#1f1726; --panel2:#271d31; --ink:#f6efe8; --ink2:#d4c8d0; --mut:#9a8ea0; --dim:#6a6070;
+  --gold:#c8a05a; --gold2:#e6c98c; --blush:#dca0ad; --line:rgba(255,255,255,.1); --line2:rgba(255,255,255,.18);
+  --soft:color-mix(in srgb,var(--gold) 16%,transparent); --grad:linear-gradient(120deg,var(--gold),var(--gold2));
+  --ease:cubic-bezier(.16,.84,.32,1); --shadow:0 40px 90px -38px rgba(0,0,0,.85);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;overflow-x:hidden}
+h1,h2,h3{font-family:'El Messiri',sans-serif;font-weight:700;line-height:1.4;letter-spacing:normal;text-wrap:balance}
+p{text-wrap:pretty}
+.en{font-family:'Cormorant Garamond',serif;font-style:italic}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.ey{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;letter-spacing:.12em;font-size:1.05rem;color:var(--gold2);display:inline-flex;align-items:center;gap:12px}
+.ey::before{content:"";width:34px;height:1px;background:var(--gold2);opacity:.7}
+.ac{color:var(--gold2)}.gr{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* preloader */
+#pre{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;transition:opacity .8s,visibility .8s}
+#pre.done{opacity:0;visibility:hidden;display:none}
+#pre .lg{font-family:'El Messiri';font-weight:700;font-size:1.9rem;color:var(--ink);letter-spacing:.04em}
+#pre .lg span{color:var(--gold2)}
+#pre .bar{width:140px;height:1px;background:rgba(255,255,255,.14);overflow:hidden}
+#pre .bar i{display:block;height:100%;width:40%;background:var(--gold);animation:ld 1.2s infinite}
+@keyframes ld{0%{transform:translateX(-160%)}100%{transform:translateX(420%)}}
+#prog{position:fixed;top:0;inset-inline:0;height:2px;z-index:1000;transform-origin:right;transform:scaleX(0);background:var(--grad)}
+@supports (animation-timeline:scroll()){#prog{animation:pf linear both;animation-timeline:scroll(root)}}
+@keyframes pf{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+/* nav */
+.nav{position:fixed;top:16px;inset-inline:0;z-index:900}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:13px 26px;background:color-mix(in srgb,var(--bg) 55%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);border-radius:16px;transition:.4s}
+.nav.scz .wrap{background:color-mix(in srgb,var(--bg) 90%,transparent);box-shadow:0 18px 50px -26px rgba(0,0,0,.7)}
+.brand{font-family:'El Messiri';font-weight:700;font-size:1.2rem;display:flex;align-items:center;gap:11px}
+.brand .mk{width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold2);font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:1.15rem}
+.menu{display:flex;gap:30px;align-items:center}
+.menu a{font-weight:500;font-size:.93rem;color:var(--ink2);position:relative;transition:.25s}
+.menu a:not(.nbtn):hover{color:var(--ink)}
+.menu a:not(.nbtn)::after{content:"";position:absolute;inset-block-end:-6px;inset-inline-end:0;width:0;height:1px;background:var(--gold);transition:width .35s var(--ease)}
+.menu a:not(.nbtn):hover::after{width:100%}
+.menu a.nbtn{background:var(--gold);color:#1a130d;padding:11px 22px;border-radius:11px;font-weight:700;font-size:.86rem;font-family:'Tajawal'}
+.menu a.nbtn:hover{background:var(--gold2);transform:translateY(-2px)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:6px;z-index:960}
+.burger span{width:24px;height:2px;background:var(--ink);border-radius:2px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;z-index:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center 22%;animation:kb 30s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{0%{transform:scale(1.05)}100%{transform:scale(1.2) translate(1.5%,-1.5%)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,color-mix(in srgb,var(--bg) 88%,transparent) 0%,color-mix(in srgb,var(--bg) 60%,transparent) 42%,color-mix(in srgb,var(--bg) 22%,transparent) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .ey{margin-bottom:24px}
+.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);margin-bottom:22px;line-height:1.18;max-width:15ch}
+.hero h1 .l2{display:block}
+.hero .sub{font-size:1.22rem;color:var(--ink2);max-width:46ch;margin-bottom:36px}
+.hcta{display:flex;gap:15px;flex-wrap:wrap;align-items:center}
+.btn{padding:16px 34px;border-radius:12px;font-weight:700;font-size:.98rem;transition:.3s;display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:0;font-family:'Tajawal'}
+.btn-p{background:var(--gold);color:#1a130d;box-shadow:0 20px 46px -16px color-mix(in srgb,var(--gold) 70%,transparent);will-change:transform}
+.btn-p:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-g{background:rgba(255,255,255,.06);border:1px solid var(--line2);color:var(--ink)}
+.btn-g:hover{border-color:var(--gold);color:var(--gold2)}
+.hstat{display:flex;gap:34px;margin-top:42px;flex-wrap:wrap}
+.hstat .it b{font-family:'Cormorant Garamond';font-style:italic;color:var(--gold2);font-size:1.9rem;display:block;line-height:1}
+.hstat .it span{font-size:.82rem;color:var(--mut);letter-spacing:.04em}
+.scrollcue{position:absolute;inset-block-end:26px;inset-inline-start:50%;transform:translateX(50%);z-index:3;color:var(--mut);font-size:.7rem;letter-spacing:.3em;writing-mode:vertical-rl;display:flex;align-items:center;gap:10px}
+.scrollcue::after{content:"";width:1px;height:40px;background:linear-gradient(var(--gold),transparent);animation:cue 2s infinite}
+@keyframes cue{0%{opacity:.2;transform:scaleY(.4)}50%{opacity:1}100%{opacity:.2;transform:scaleY(1)}}
+.rv{opacity:0;transform:translateY(42px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+section{padding:118px 0;position:relative}
+.shead{max-width:680px;margin:0 auto 62px;text-align:center}
+.shead h2{font-size:clamp(2.2rem,5vw,3.3rem);margin:16px 0}
+.shead p{color:var(--mut);font-size:1.08rem}
+/* marquee */
+.mq{border-block:1px solid var(--line);background:var(--panel);overflow:hidden;padding:20px 0}
+.mq .row{display:flex;gap:44px;width:max-content;animation:marq 30s linear infinite;white-space:nowrap}
+.mq .row span{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:1.35rem;color:var(--ink2);display:inline-flex;align-items:center;gap:18px;letter-spacing:.02em}
+.mq .row span::before{content:"✦";color:var(--gold);font-size:.7rem;font-style:normal}
+@keyframes marq{to{transform:translateX(50%)}}
+/* about */
+.about .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
+.about .imwrap{position:relative}
+.about .im{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.about .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.about .imwrap:hover .im img{transform:scale(1.05)}
+.about .imframe{position:absolute;inset:-14px;border:1px solid var(--gold);border-radius:18px;z-index:-1;opacity:.5}
+.about .lead{font-size:1.24rem;color:var(--ink);margin-bottom:18px;font-weight:500;line-height:1.7}
+.about p.bd{color:var(--mut);margin-bottom:16px}
+.sig{font-family:'Cormorant Garamond';font-style:italic;font-size:1.7rem;color:var(--gold2);margin-top:8px}
+/* collections */
+.col-s{background:var(--panel)}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ccard{position:relative;border:1px solid var(--line);border-radius:16px;padding:32px 26px;transition:.45s;overflow:hidden;background:color-mix(in srgb,var(--bg) 60%,transparent)}
+.ccard::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.ccard:hover{transform:translateY(-6px);border-color:var(--line2);box-shadow:var(--shadow)}
+.ccard:hover::before{transform:scaleX(1)}
+.ccard .num{font-family:'Cormorant Garamond';font-style:italic;color:var(--gold);font-size:1.1rem;opacity:.6}
+.ccard h3{font-size:1.2rem;margin:14px 0 8px}.ccard p{color:var(--mut);font-size:.93rem}
+/* lookbook */
+.lb .fgrid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:155px;gap:14px}
+.fitem{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.fitem img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.fitem .cap{position:absolute;inset-block-end:0;inset-inline:0;padding:34px 18px 16px;background:linear-gradient(transparent,color-mix(in srgb,var(--bg) 94%,transparent));font-family:'El Messiri';font-weight:600;font-size:1rem;opacity:0;transform:translateY(10px);transition:.45s}
+.fitem .cap span{display:block;font-family:'Cormorant Garamond';font-style:italic;color:var(--gold2);font-size:.85rem;font-weight:500}
+.fitem:hover img{transform:scale(1.07)}.fitem:hover .cap{opacity:1;transform:none}
+.fitem.tall{grid-row:span 3;grid-column:span 2}
+.fitem.wide{grid-row:span 2;grid-column:span 2}
+.fitem.std{grid-row:span 2;grid-column:span 2}
+/* reel strip */
+.reel-s{background:linear-gradient(180deg,var(--bg),var(--panel) 50%,var(--bg));overflow:hidden}
+.reel-wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.reel-frame{position:relative;height:560px;border-radius:20px;overflow:hidden;border:1px solid var(--line2);box-shadow:var(--shadow);-webkit-mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent)}
+.reel-track{display:flex;flex-direction:column;gap:14px;animation:reelup 26s linear infinite}
+.reel-frame:hover .reel-track{animation-play-state:paused}
+.reel-track img{width:100%;height:340px;object-fit:cover;border-radius:14px}
+@keyframes reelup{0%{transform:translateY(0)}100%{transform:translateY(-50%)}}
+.reel-s h2{font-size:clamp(2rem,4.6vw,3rem);margin-bottom:18px}
+.reel-s p{color:var(--ink2);margin-bottom:14px;font-size:1.07rem}
+/* trust */
+.trust{border-block:1px solid var(--line);background:var(--panel)}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;text-align:center}
+.tgrid .it b{font-family:'Cormorant Garamond';font-style:italic;font-size:2.6rem;color:var(--gold2);display:block;line-height:1}
+.tgrid .it span{color:var(--mut);font-size:.92rem;margin-top:8px;display:block}
+/* appointment */
+.appt .box{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.appt h2{font-size:clamp(2.1rem,4.8vw,3rem);margin-bottom:16px}
+.appt p{color:var(--ink2);margin-bottom:26px;font-size:1.06rem}
+.form{display:flex;flex-direction:column;gap:14px}
+.form .fr{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{font-size:.8rem;color:var(--mut);margin-bottom:6px;display:block}
+.form input,.form select,.form textarea{width:100%;background:color-mix(in srgb,var(--bg) 70%,transparent);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);font-family:'Tajawal';font-size:.96rem;transition:.3s}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
+.form textarea{min-height:96px;resize:vertical}
+.form .btn-p{justify-content:center;margin-top:6px}
+.contact-side{background:var(--panel2);border:1px solid var(--line);border-radius:18px;padding:34px}
+.contact-side h3{font-size:1.3rem;margin-bottom:20px}
+.cline{display:flex;align-items:center;gap:15px;padding:14px 0;border-block-end:1px solid var(--line)}
+.cline:last-child{border:0}
+.cline .ci{width:44px;height:44px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cline .ci svg{width:20px;height:20px;stroke:var(--gold2);fill:none;stroke-width:1.7}
+.cline .lab{font-size:.76rem;color:var(--mut)}.cline .val{font-weight:700}
+/* footer */
+footer{border-top:1px solid var(--line);padding:54px 0 34px;text-align:center;color:var(--mut)}
+.fbrand{font-family:'El Messiri';font-weight:700;font-size:1.7rem;color:var(--ink);margin-bottom:6px}
+.fsoc{display:flex;gap:14px;justify-content:center;margin:20px 0}
+.fsoc a{width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;transition:.3s;color:var(--ink2)}
+.fsoc a:hover{border-color:var(--gold);color:var(--gold2);transform:translateY(-3px)}
+.fsoc svg{width:19px;height:19px;fill:currentColor}
+.cp{font-size:.84rem;color:var(--dim);border-top:1px solid var(--line);padding-top:20px;margin-top:6px}.cp a{color:var(--gold2)}
+.fab{position:fixed;inset-block-end:22px;inset-inline-start:22px;z-index:800;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.6);transition:.3s}
+.fab svg{width:30px;height:30px;fill:#fff}
+.fab:hover{transform:scale(1.1)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1!important;transform:none!important}#prog{display:none}}
+@media(max-width:980px){.about .grid,.reel-wrap,.appt .box{grid-template-columns:1fr;gap:38px}.cgrid{grid-template-columns:repeat(2,1fr)}.tgrid{grid-template-columns:repeat(2,1fr);gap:36px 20px}.reel-frame{height:460px}
+  .lb .fgrid{grid-template-columns:repeat(2,1fr)}.fitem.tall,.fitem.wide,.fitem.std{grid-column:span 1;grid-row:span 2}
+  .menu{position:fixed;inset-block:0 auto;top:0;inset-inline-end:0;height:100vh;width:80%;max-width:320px;background:var(--panel);flex-direction:column;justify-content:center;gap:28px;transform:translateX(-110%);transition:.45s;z-index:950;border-inline-start:1px solid var(--line)}
+  .menu.open{transform:none}.burger{display:flex}section{padding:78px 0}}
+@media(max-width:560px){.cgrid,.form .fr{grid-template-columns:1fr}.hstat{gap:24px}}
+</style>
+</head>
+<body>
+<div id="pre"><div class="lg">ام <span>سليمان</span></div><div class="bar"><i></i></div></div>
+<div id="prog"></div>
+<nav class="nav" id="nav"><div class="wrap">
+  <a href="#home" class="brand"><span class="mk">US</span>ام سليمان</a>
+  <div class="menu" id="navmenu">
+    <a href="#about">القصة</a><a href="#collections">المجموعات</a><a href="#lookbook">الأعمال</a><a href="#appointment">احجزي موعدكِ</a>
+    <a href="https://wa.me/966505213916" target="_blank" rel="noopener" class="nbtn">تواصلي</a>
+  </div>
+  <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+</div></nav>
+
+<header class="hero" id="home">
+  <div class="bg"><img src="enh/p1.jpg" alt="فستان سهرة من تصميم ام سليمان"></div>
+  <div class="wrap">
+    <span class="ey">دار أزياء · الرياض</span>
+    <h1>أناقةٌ تُفصَّل<span class="l2">على <span class="ac">مقاسكِ</span></span></h1>
+    <p class="sub">فساتين سهرة وزفاف وتجهيز عرايس، تُصمَّم وتُخاط بأيادٍ سعودية لتروي حضوركِ في أهم لحظاتكِ.</p>
+    <div class="hcta">
+      <a href="#appointment" class="btn btn-p">احجزي موعدكِ الخاص</a>
+      <a href="#lookbook" class="btn btn-g">شاهدي الأعمال</a>
+    </div>
+    <div class="hstat">
+      <div class="it"><b class="en">117K</b><span>متابعة على إنستغرام</span></div>
+      <div class="it"><b class="en">آلاف</b><span>العرائس والإطلالات</span></div>
+      <div class="it"><b class="en">تفصيل</b><span>حسب الطلب على مقاسكِ</span></div>
+    </div>
+  </div>
+  <div class="scrollcue">SCROLL</div>
+</header>
+
+<div class="mq"><div class="row">
+  <span>فساتين سهرة</span><span>فساتين زفاف</span><span>تجهيز عرايس</span><span>تفصيل حسب الطلب</span><span>تطريز يدوي</span><span>إطلالات المناسبات</span>
+  <span>فساتين سهرة</span><span>فساتين زفاف</span><span>تجهيز عرايس</span><span>تفصيل حسب الطلب</span><span>تطريز يدوي</span><span>إطلالات المناسبات</span>
+</div></div>
+
+<section id="about" class="about"><div class="wrap"><div class="grid">
+  <div class="imwrap rv">
+    <div class="im"><img src="enh/p2.jpg" alt="تطريز يدوي على فستان سهرة"></div>
+    <div class="imframe"></div>
+  </div>
+  <div class="rv d1">
+    <span class="ey">القصة</span>
+    <h2 style="font-size:clamp(2rem,4.2vw,2.9rem);margin:16px 0 22px">تصميمٌ يبدأ من<br>حلمكِ بالإطلالة</h2>
+    <p class="lead">أنا ام سليمان، مصمّمة أزياء من الرياض. أؤمن أن لكل امرأة لحظةً تستحق فستاناً يُروى عنه.</p>
+    <p class="bd">من فساتين السهرة إلى أثواب الزفاف وتجهيز العرائس، أصمّم كل قطعة بعناية، وأختار الأقمشة والتطريز ليكون الفستان امتداداً لشخصيتكِ، لا مجرد ثوبٍ تلبسينه.</p>
+    <p class="bd">كل تصميم يُفصَّل على مقاسكِ بأيادٍ سعودية، بخصوصيةٍ تامة ومتابعةٍ من أول فكرة حتى لحظة إطلالتكِ.</p>
+    <div class="sig">ام سليمان</div>
+  </div>
+</div></div></section>
+
+<section id="collections" class="col-s"><div class="wrap">
+  <div class="shead rv"><span class="ey">المجموعات</span><h2>أناقةٌ <span class="gr">لكل مناسبة</span></h2><p>تصاميم تُفصَّل خصيصاً لكِ، مهما كانت مناسبتكِ.</p></div>
+  <div class="cgrid">
+    <div class="ccard rv"><div class="num en">01</div><h3>فساتين السهرة</h3><p>إطلالات راقية للمناسبات والحفلات، بأقمشة فاخرة وقصّات تُبرز أناقتكِ.</p></div>
+    <div class="ccard rv d1"><div class="num en">02</div><h3>فساتين الزفاف</h3><p>ثوب يومكِ الأهم، يُصمَّم بحبٍّ وتفاصيل تليق بعروسٍ استثنائية.</p></div>
+    <div class="ccard rv d2"><div class="num en">03</div><h3>تجهيز العرائس</h3><p>تجهيز متكامل للعروس، من فستان الزفاف إلى إطلالات الجلوة والمناسبات.</p></div>
+    <div class="ccard rv d3"><div class="num en">04</div><h3>تفصيل حسب الطلب</h3><p>فكرتكِ تتحوّل إلى تصميم خاص، يُفصَّل على مقاسكِ وذوقكِ وحدكِ.</p></div>
+  </div>
+</div></section>
+
+<section id="lookbook" class="lb"><div class="wrap">
+  <div class="shead rv"><span class="ey">الأعمال</span><h2>من <span class="gr">أعمالنا</span></h2><p>لمحة من تصاميمَ صُمّمت وفُصِّلت لإطلالاتٍ لا تُنسى.</p></div>
+  <div class="fgrid">
+    <div class="fitem tall rv"><img src="enh/p4.jpg" alt="فستان سهرة وردي"><div class="cap">فستان سهرة<span>حرير وشيفون</span></div></div>
+    <div class="fitem std rv d1"><img src="enh/p7.jpg" alt="فستان سهرة تركوازي"><div class="cap">إطلالة مناسبة<span>قصّة بكتف واحد</span></div></div>
+    <div class="fitem std rv d2"><img src="enh/p11.jpg" alt="فستان ساتان وردي"><div class="cap">ساتان وكشكش<span>لمسة رومانسية</span></div></div>
+    <div class="fitem wide rv"><img src="enh/p5.jpg" alt="فستان سهرة عنابي"><div class="cap">فستان سهرة عنابي<span>أناقة كلاسيكية</span></div></div>
+    <div class="fitem std rv d1"><img src="enh/p8.jpg" alt="فستان مطرّز"><div class="cap">تطريز فاخر<span>خرز وكريستال</span></div></div>
+    <div class="fitem std rv d2"><img src="enh/p3.jpg" alt="تفصيل قماش"><div class="cap">فنّ القماش<span>كسرات يدوية</span></div></div>
+  </div>
+</div></section>
+
+<section class="reel-s"><div class="wrap"><div class="reel-wrap">
+  <div class="rv">
+    <span class="ey">الحركة</span>
+    <h2>كل قطعةٍ <span class="ac">تحكي حكاية</span></h2>
+    <p>وراء كل فستان ساعاتٌ من التصميم والتطريز والتفصيل، حتى يصل إليكِ بالشكل الذي يليق بلحظتكِ.</p>
+    <p>تابعي أحدث التصاميم أولاً بأول على إنستغرام، أو احجزي موعدكِ لتجربةٍ خاصة في الأتيليه.</p>
+    <a href="#appointment" class="btn btn-p" style="margin-top:12px">احجزي موعدكِ</a>
+  </div>
+  <div class="reel-frame rv d1"><div class="reel-track">
+    <img src="enh/p1.jpg" alt=""><img src="enh/p4.jpg" alt=""><img src="enh/p7.jpg" alt=""><img src="enh/p11.jpg" alt="">
+    <img src="enh/p1.jpg" alt=""><img src="enh/p4.jpg" alt=""><img src="enh/p7.jpg" alt=""><img src="enh/p11.jpg" alt="">
+  </div></div>
+</div></div></section>
+
+<section class="trust"><div class="wrap">
+  <div class="tgrid">
+    <div class="it rv"><b class="en">117K</b><span>متابعة على إنستغرام</span></div>
+    <div class="it rv d1"><b class="en">أيادٍ</b><span>سعودية تُفصِّل كل قطعة</span></div>
+    <div class="it rv d2"><b class="en">خصوصية</b><span>تامة في كل تجربة</span></div>
+    <div class="it rv d3"><b class="en">الرياض</b><span>أتيليه خاص بالموعد</span></div>
+  </div>
+</div></section>
+
+<section id="appointment" class="appt"><div class="wrap">
+  <div class="shead rv"><span class="ey">احجزي موعدكِ</span><h2>لنبدأ <span class="gr">تصميم إطلالتكِ</span></h2><p>احجزي موعداً خاصاً، وسنتواصل معكِ عبر واتساب لترتيب التفاصيل.</p></div>
+  <div class="box">
+    <form class="form rv" id="apptForm" onsubmit="return sendWA(event)">
+      <div class="fr">
+        <div><label>الاسم</label><input id="f_name" required placeholder="اسمكِ الكريم"></div>
+        <div><label>المناسبة</label><select id="f_occ"><option>فستان سهرة</option><option>فستان زفاف</option><option>تجهيز عروس</option><option>تفصيل خاص</option></select></div>
+      </div>
+      <div class="fr">
+        <div><label>الموعد المفضّل</label><input id="f_date" placeholder="مثال: خلال أسبوعين"></div>
+        <div><label>المدينة</label><input id="f_city" placeholder="الرياض" value="الرياض"></div>
+      </div>
+      <div><label>تفاصيل إضافية</label><textarea id="f_msg" placeholder="صفي لنا الإطلالة التي تحلمين بها..."></textarea></div>
+      <button class="btn btn-p" type="submit">إرسال عبر واتساب</button>
+    </form>
+    <div class="contact-side rv d1">
+      <h3>تواصلي معنا مباشرة</h3>
+      <a class="cline" href="https://wa.me/966505213916" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 01-12.5 7.5L3 20l1.5-5A8.5 8.5 0 1121 11.5z"/></svg></span><div><div class="lab">واتساب</div><div class="val en" dir="ltr">050 521 3916</div></div></a>
+      <div class="cline"><span class="ci"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></span><div><div class="lab">إنستغرام</div><div class="val en" dir="ltr">@dsn_22</div></div></div>
+      <div class="cline"><span class="ci"><svg viewBox="0 0 24 24"><path d="M12 3c2 4 4 5 7 5-2 1-2 3-1 5-3-1-4 0-6 3-2-3-3-4-6-3 1-2 1-4-1-5 3 0 5-1 7-5z"/></svg></span><div><div class="lab">سناب شات</div><div class="val en" dir="ltr">idsn_22</div></div></div>
+      <div class="cline"><span class="ci"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><div class="lab">الموقع</div><div class="val">الرياض · بالموعد المسبق</div></div></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fbrand">ام سليمان</div>
+  <div class="en" style="color:var(--gold2);font-size:1.1rem">Um Suliman · Atelier</div>
+  <div class="fsoc">
+    <a href="https://wa.me/966505213916" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.9.9-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7.3 7.3 0 01-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.9 2.9 0 006 9.3a5 5 0 001.1 2.7 11.6 11.6 0 004.4 3.9 5 5 0 002.2.5 2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+    <a href="https://www.instagram.com/dsn_22/" target="_blank" rel="noopener" aria-label="إنستغرام"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9s.7.8.9 1.4c.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2a3.9 3.9 0 01-.9 1.4 3.9 3.9 0 01-1.4.9c-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4a3.9 3.9 0 01-1.4-.9 3.9 3.9 0 01-.9-1.4c-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4s.8-.7 1.4-.9c.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1018.6 12 6.6 6.6 0 0012 5.4zm0 10.9A4.3 4.3 0 1116.3 12 4.3 4.3 0 0112 16.3zm6.8-11.1a1.5 1.5 0 11-1.5-1.5 1.5 1.5 0 011.5 1.5z"/></svg></a>
+  </div>
+  <div class="fl" style="font-size:.9rem;margin-bottom:14px">ام سليمان للأزياء · مصممة أزياء وتجهيز عرايس · الرياض، المملكة العربية السعودية</div>
+  <div class="cp">© 2026 ام سليمان · جميع الحقوق محفوظة · صُمّم بواسطة <a href="https://wa.me/966505989304" target="_blank" rel="noopener">Ali</a></div>
+</div></footer>
+<a class="fab" href="https://wa.me/966505213916" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.9.9-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7.3 7.3 0 01-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.9 2.9 0 006 9.3a5 5 0 001.1 2.7 11.6 11.6 0 004.4 3.9 5 5 0 002.2.5 2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+<script>
+function sendWA(e){e.preventDefault();var n=document.getElementById('f_name').value,o=document.getElementById('f_occ').value,d=document.getElementById('f_date').value,c=document.getElementById('f_city').value,m=document.getElementById('f_msg').value;var t='السلام عليكم، حابة أحجز موعد 🌸%0aالاسم: '+n+'%0aالمناسبة: '+o+(d?'%0aالموعد المفضّل: '+d:'')+(c?'%0aالمدينة: '+c:'')+(m?'%0aتفاصيل: '+m:'');window.open('https://wa.me/966505213916?text='+t,'_blank');return false;}
+(function(){
+  function hp(){var p=document.getElementById('pre');if(p)p.classList.add('done');}
+  window.addEventListener('load',function(){setTimeout(hp,700);});setTimeout(hp,3000);
+  var nav=document.getElementById('nav'),prog=document.getElementById('prog');
+  var cssT=window.CSS&&CSS.supports&&CSS.supports('animation-timeline: scroll()');
+  function sc(){if(scrollY>40)nav.classList.add('scz');else nav.classList.remove('scz');if(!cssT&&prog){var d=document.documentElement,h=d.scrollHeight-d.clientHeight;prog.style.transform='scaleX('+(h>0?Math.min(d.scrollTop/h,1):0)+')';}}
+  addEventListener('scroll',sc,{passive:true});sc();
+  var b=document.getElementById('burger'),mm=document.getElementById('navmenu');
+  if(b&&mm){b.addEventListener('click',function(){mm.classList.toggle('open');});mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mm.classList.remove('open');});});}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1,rootMargin:'0px 0px -7% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  setTimeout(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){el.classList.add('in');});},2800);
+})();
+</script>
+</body>
+</html>
